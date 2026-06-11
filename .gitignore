@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.db
+*.pkl
+forecast_data/
+results/
+.env
+.idea/
